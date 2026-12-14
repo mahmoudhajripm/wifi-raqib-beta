@@ -2,7 +2,12 @@
 
 **[⬇ Download the app / Télécharger / تنزيل التطبيق](https://github.com/mahmoudhajripm/wifi-raqib-beta/raw/main/wifi-raqib-beta.apk)**
 
-Version 0.9.0-beta.2 · Android 8+ · أندرويد 8 أو أحدث
+Version 0.9.0-beta.3 · Android 8+ · أندرويد 8 أو أحدث
+
+📣 **News and new versions · Actualités et nouvelles versions · الأخبار والإصدارات الجديدة:** [facebook.com/WiFiRaqib](https://www.facebook.com/WiFiRaqib/)
+Visit from time to time: newer versions with more options are announced there.
+Passez de temps en temps : les nouvelles versions avec plus d’options y sont annoncées.
+زر الصفحة من حين لآخر: نعلن فيها عن إصدارات أحدث بخيارات أكثر.
 
 <img src="qr-download.png" width="140" alt="QR code to this page">
 
