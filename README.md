@@ -2,7 +2,11 @@
 
 **[⬇ Download the app / Télécharger / تنزيل التطبيق](https://github.com/mahmoudhajripm/wifi-raqib-beta/raw/main/wifi-raqib-beta.apk)**
 
-Version 0.9.0-beta.3 · Android 8+ · أندرويد 8 أو أحدث
+Version 0.9.0-beta.4 · Android 8+ · أندرويد 8 أو أحدث
+
+🆕 **Beta 4:** more routers for 🇹🇳 Tunisia, 🇱🇾 Libya, 🇪🇬 Egypt, 🇩🇿 Algeria. Tell us your router model on [the Facebook page](https://www.facebook.com/WiFiRaqib/).
+Plus de box pour la Tunisie, la Libye, l’Égypte et l’Algérie. Donnez-nous le modèle de votre box sur la page Facebook.
+راوترات أكثر لتونس وليبيا ومصر والجزائر. أخبرنا بموديل الراوتر عندك على صفحة فيسبوك.
 
 📣 **News and new versions · Actualités et nouvelles versions · الأخبار والإصدارات الجديدة:** [facebook.com/WiFiRaqib](https://www.facebook.com/WiFiRaqib/)
 Visit from time to time: newer versions with more options are announced there.
